@@ -1,0 +1,18 @@
+field,type,description
+worker_id,string,Synthetic worker identifier; no real employee identity is used.
+work_date,date,Synthetic operational date.
+shift,categorical,Shift grouping used for comparison.
+operational_area,categorical,"Neutralized operating area, Area 1 through Area 6."
+activity_assigned,categorical,"Neutralized activity, Activity A through Activity E."
+previous_activity,categorical,Activity assigned in the prior record.
+readiness_delay_min,numeric,Minutes between shift start and productive assignment.
+activity_duration_min,numeric,Minutes assigned to the activity.
+units_processed,integer,Synthetic output volume during the activity.
+output_rate_per_hour,numeric,Synthetic productivity rate in units per labor hour.
+allocation_rotation_score,integer,Synthetic 0-100 score indicating allocation rotation quality.
+high_workload_flag,boolean,1 indicates a higher-workload assignment classification.
+repeated_high_workload_pattern,boolean,1 indicates repeated higher-workload assignment pattern.
+exception_count,integer,Synthetic operational exceptions or rework count.
+capacity_overflow_count,integer,Synthetic capacity overflow events.
+irregular_item_volume,integer,Synthetic volume of irregular or non-standard items.
+flow_constraint_flag,boolean,1 indicates a simulated operational flow constraint.

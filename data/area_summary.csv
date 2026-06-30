@@ -1,0 +1,7 @@
+operational_area,records,average_irregular_item_volume,average_exception_count,average_capacity_overflow_count,flow_constraint_rate
+Area 1,833,435.5,4.83,2.0,0.1261
+Area 2,834,426.7,4.85,1.92,0.1151
+Area 3,834,432.6,4.88,1.98,0.0983
+Area 4,833,419.9,5.02,2.03,0.1429
+Area 5,833,422.5,5.04,2.04,0.1116
+Area 6,833,421.0,4.93,2,0.1164

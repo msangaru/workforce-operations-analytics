@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this portfolio framework, please cite it as below."
+title: "Workforce Operations Analytics & Decision Intelligence"
+type: software
+authors:
+  - family-names: Sangaru
+    given-names: Manohar
+year: 2026
+license: MIT
+abstract: "A synthetic, company-neutral workforce operations analytics portfolio covering data curation, EDA, KPI governance, visualization, and executive decision support."

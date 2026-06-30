@@ -1,0 +1,11 @@
+metric,value,unit
+Records analyzed,5000,count
+Workers represented,120,count
+Average readiness delay,10.02,minutes
+Median readiness delay,10.1,minutes
+Ready within 15 minutes,0.8492,share
+Average output rate,192.35,units/hour
+Average rotation score,79.96,score/100
+High-workload assignments,0.6898,share
+Repeated high-workload patterns,0.457,share
+Flow-constraint records,0.1184,share
